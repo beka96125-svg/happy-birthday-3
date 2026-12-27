@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Туулган күнүң менен!</title>
+<meta name="claude:search" content="Туулган күнгө арналган жарык стилдеги куттуктоо баракчасы. Баскычты басканда жылуу кат жана каалоолор ачылат.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;600&display=swap">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px 16px;box-sizing:border-box;background:#f4e9e4;color:#3d2b2f;font:16px/1.7 Manrope,system-ui,sans-serif;text-align:center}
+main{width:100%;max-width:520px;background:#fffdfb;border-radius:24px;padding:48px 28px;box-sizing:border-box;box-shadow:0 20px 60px #8a5a5a26}
+h1{font:italic 500 clamp(40px,11vw,60px)/1.1 "Cormorant Garamond",Georgia,serif;margin:12px 0 20px;color:#a8485f}
+.flower{font-size:56px;line-height:1}
+button{font:600 16px Manrope,system-ui,sans-serif;background:#a8485f;color:#fff;border:0;border-radius:99px;padding:14px 32px;cursor:pointer;margin-top:12px}
+#letter{animation:in 1s ease both}
+[hidden]{display:none!important}
+ul{list-style:none;padding:0;margin:28px 0}
+li{border-top:1px solid #ecd9d5;padding:14px 0;font:500 22px/1.4 "Cormorant Garamond",Georgia,serif}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <div id="cover">
+    <div class="flower">💐</div>
+    <h1>Туулган күнүң менен!</h1>
+    <p>Сага куттуктоо кат келди.</p>
+    <button id="open">Ачуу</button>
+  </div>
+  <div id="letter" hidden>
+    <div class="flower">🎂</div>
+    <h1>Бүгүн сенин күнүң</h1>
+    <p>Бар болгонуң үчүн рахмат. Сени менен жөнөкөй күндөр да жылуу болуп калат.</p>
+    <ul>
+      <li>Туулган күнүң менен! Бул жыл сага жакшылык алып келсин. Жаркын таңдар, жагымдуу жаңылыктар жана жанында өзүңдү жеңил сезген адамдар көп болсун. Чын дилиңден жаккан иштерге убактың ар дайым жетсин.</li>
+      <li>Сага бекем ден соолук жана күч-кубат каалайм. Чарчоо тез тарап, жакшы маанай узакка сакталсын. Өзүңдү аяр, анткени сендей керемет жалгыз.</li>
+      <li>Кыялдарың кийинкиге калбасын. Жаңы ишти баштоого тайманбастык, аягына чыгарууга чыдамкайлык жана ар бир кичинекей кадамдан кубаныч каалайм. Баары ойдогудай болот!</li>
+      <li>Алыстан издөөнүн кереги жок бакыт каалайм. Ысык чайда, сүйүктүү ырда, түн ортосуна чейинки маекте, күтүлбөгөн жолугушууда. Андай учурлар улам көбөйө берсин.</li>
+      <li>Жашооңдо тынчтык жана эртеңки күнгө ишеним болсун. Кыйынчылыктар ойлогондон жеңил чечилип, жардам өз убагында келсин. Мага ар дайым таяна аларыңды бил.</li>
+      <li>Майрамың менен! Көбүрөөк жылмайып жүр, жылмаюу сага абдан жарашат. Күлкүгө себеп көп болсун. Бул күн жакшылык менен гана эсиңде калсын.</li>
+    </ul>
+    <p>Бекем кучактайм 🤍</p>
+  </div>
+</main>
+<script>
+document.getElementById('open').onclick=()=>{
+  document.getElementById('cover').hidden=true;
+  document.getElementById('letter').hidden=false;
+};
+</script>
+</body>
+</html>
